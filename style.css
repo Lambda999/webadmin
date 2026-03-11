@@ -1,0 +1,58 @@
+:root { font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif; color: #1f2a44; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f6fb; }
+.page { min-height: 100vh; display: flex; }
+.sidebar { width: 290px; background: linear-gradient(180deg, #0b1734 0%, #14284e 60%, #11203f 100%); color: #d5e1ff; padding: 24px 16px; display: flex; flex-direction: column; }
+.brand { display:flex; gap:12px; align-items:center; padding: 8px 10px 22px; border-bottom: 1px solid rgba(255,255,255,.08); }
+.brand-icon { width:40px;height:40px;border-radius:12px;background:radial-gradient(circle,#6f48ff,#4b2aff);display:grid;place-items:center;font-size:18px; }
+.brand h1 { margin:0; font-size:36px; line-height:1; }
+.brand p { margin:6px 0 0; color:#9fb2d8; }
+.menu-title { margin:18px 10px 10px; color:#7f94bc; font-size:14px; }
+.menu { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+.menu-item { position:relative; display:flex; gap:10px; align-items:center; padding:14px 14px; border-radius:14px; color:#8fa4ca; }
+.menu-item strong{display:block; font-size:24px; color:#d7e4ff; font-weight:600;}
+.menu-item span{font-size:18px; color:#7c91bc;}
+.emoji-icon { width:28px; text-align:center; font-size:18px; }
+.menu-item.active { background: linear-gradient(90deg,#31256f,#3b3186); border:1px solid rgba(146,122,255,.3); }
+.menu-item.active .dot { width:8px;height:8px;border-radius:50%;background:#886eff; margin-left:auto; }
+.bottom-tools { margin-top:auto; display:flex; flex-direction:column; gap:14px; }
+.setting { padding:14px; border:1px solid rgba(255,255,255,.12); border-radius:12px; }
+.tip { padding:14px; font-size:13px; color:#ffce5f; background:rgba(255,207,94,.08); border:1px solid rgba(255,207,94,.2); border-radius:12px; line-height:1.6; }
+.content { flex:1; padding: 0 32px 28px; }
+.topbar { height:72px; border-bottom:1px solid #dfe6f3; display:flex; justify-content:space-between; align-items:center; }
+.helper { color:#7d8da8; font-size:24px; }
+.profile { display:flex; align-items:center; gap:10px; }
+.profile strong{ display:block; font-size:32px; }
+.profile span{ color:#8493ab; font-size:20px; }
+.avatar { width:42px; height:42px; border-radius:50%; background:#5f42ff; color:#fff; display:grid; place-items:center; font-weight:700; }
+.hero { margin:28px 0 16px 100px; }
+.step { color:#7b4dff; font-weight:700; font-size:28px; }
+.hero h2 { margin:8px 0; font-size:64px; color:#0f2450; }
+.hero p { margin:0; font-size:40px; color:#6b83aa; }
+.grid { margin: 30px 100px 0; display:grid; grid-template-columns: 1.1fr 1fr; gap:22px; align-items:start; }
+.card { border-radius:16px; border:1px solid #d7deea; }
+.card-header { display:flex; align-items:center; gap:12px; }
+.card-header h3 { margin:0; font-size:20px; }
+.card-header p { margin:4px 0 0; color:#8da0bd; }
+.icon { width:38px; height:38px; border-radius:12px; display:grid; place-items:center; }
+.icon.blue { background:#ecf3ff; }
+.icon.orange { background:#fff4e8; }
+.icon.green { background:#eafcf4; }
+.country-list { margin-top:14px; max-height:410px; overflow:auto; display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:12px 22px; padding-right:8px; }
+.country { border:0; background:transparent; display:flex; align-items:center; gap:10px; text-align:left; cursor:pointer; border-radius:10px; padding:8px; }
+.country:hover { background:#f2f6ff; }
+.country.selected { background:#edf3ff; }
+.code { font-weight:700; font-size:22px; color:#263145; width:34px; }
+.country strong{ display:block; font-size:30px; color:#24324c; }
+.country small{ color:#7c8eaa; font-size:28px; }
+.right-panel { display:flex; flex-direction:column; gap:20px; }
+.tags { display:flex; flex-wrap:wrap; gap:10px; }
+.tag { cursor:pointer; padding: 8px 10px; }
+.tag.selected { --el-tag-bg-color: #e7efff; --el-tag-border-color: #7e9fff; --el-tag-text-color:#325fe8; }
+.actions { display:flex; justify-content:flex-end; margin: 28px 100px 0; }
+.actions .el-button { min-width:180px; }
+@media (max-width: 1300px) {
+  .hero, .grid, .actions { margin-left: 20px; margin-right: 20px; }
+  .hero h2 { font-size: 40px; }
+  .hero p { font-size: 22px; }
+}
